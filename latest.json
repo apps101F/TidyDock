@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "https://github.com/apps101F/TidyDock/releases/tag/v1.0.0",
+  "pub_date": "2026-12-25T13:18:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV2tVZDZicjBuL05VMitxNnBWWDBaOGE0QTE3Ly9vWURJWTY5eTV6cjZ4M0FubE01azlXRVpWbG1HTmdIYVN2ekNENGsxRkNNWGlTL21aYTlxcUl4MmZ0dzU4WlNDcndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA0NjY5CWZpbGU6VGlkeURvY2tfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCmgyMEJLdUxxN0hqek84WFpTNXFsc3JBSEJIVDVtQlhEa2NXOWR5VmtOUG5lUXNWUGNvNEozc25VMVlUcDFuaHpHOVJkL2t4RUovSnJ4MG9yWktXMERRPT0K",
+      "url": "https://github.com/apps101F/TidyDock/releases/download/v1.0.0/TidyDock_1.0.0_x64-setup.exe"
+    }
+  }
+}
